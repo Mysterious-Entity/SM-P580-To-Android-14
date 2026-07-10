@@ -51,5 +51,5 @@ The first boot sequence into Android 14 typically takes between 3 to 7 minutes w
 
 
 
-PS: This kit will ONLY work on the SM-P580, or gtanotexlwifi.
+PS: This will ONLY work on the SM-P580, or gtanotexlwifi.
 
